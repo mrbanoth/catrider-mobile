@@ -2,6 +2,12 @@
 
 A bright yellow-and-coral, cross-platform food-delivery **demo** built with Expo Router, React Native and TypeScript. Inspired by the supplied Catrider login/welcome reference, extended into a clean modern customer ordering experience.
 
+## Download Android APK
+
+[![Download APK](https://img.shields.io/badge/Download-Android_APK-FFD600?style=for-the-badge&logo=android&logoColor=black)](https://github.com/mrbanoth/catrider-mobile/releases)
+
+**Status: APK not published yet.** This button opens GitHub Releases, where the installable APK will be available once a successful build is uploaded. No APK is currently promised by this link.
+
 ## Features
 - Welcome screen and demo sign in (any valid email + 4-character password; **not** secure authentication)
 - Food discovery, category filters and search
