@@ -1,4 +1,19 @@
-# Catrider 🐱🛵
+<div align="center">
+
+# Catrider
+
+**Good food. Good mood.**
+
+Cross-platform food ordering prototype
+
+[![Android build](https://github.com/mrbanoth/catrider-mobile/actions/workflows/android-apk.yml/badge.svg)](https://github.com/mrbanoth/catrider-mobile/actions/workflows/android-apk.yml)
+![Expo](https://img.shields.io/badge/Expo-57-111111)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6)
+![Stage](https://img.shields.io/badge/Stage-Demo-FFD600)
+
+[Download](#download-android-apk) · [Screens](#screen-gallery) · [Setup](#run-locally) · [Architecture](docs/ARCHITECTURE.md)
+
+</div>
 
 A bright yellow-and-coral, cross-platform food-delivery **demo** built with Expo Router, React Native and TypeScript. Inspired by the supplied Catrider login/welcome reference, extended into a clean modern customer ordering experience.
 
@@ -6,7 +21,7 @@ A bright yellow-and-coral, cross-platform food-delivery **demo** built with Expo
 
 [![Download APK](https://img.shields.io/badge/Download-Android_APK-FFD600?style=for-the-badge&logo=android&logoColor=black)](https://github.com/mrbanoth/catrider-mobile/releases/latest/download/catrider-android-demo.apk)
 
-**Status:** The APK is not yet published. The download button will work only after a successful Android build creates a GitHub Release. Check [Android build status](https://github.com/mrbanoth/catrider-mobile/actions/workflows/android-apk.yml) or [Releases](https://github.com/mrbanoth/catrider-mobile/releases). This is a demo APK, not a production app.
+**Availability:** The download button works after the first successful Android build publishes a GitHub Release. Check [Android build status](https://github.com/mrbanoth/catrider-mobile/actions/workflows/android-apk.yml) or [Releases](https://github.com/mrbanoth/catrider-mobile/releases). This is a demo APK, not a production app.
 
 ## Features
 - Welcome screen and demo sign in (any valid email + 4-character password; **not** secure authentication)
@@ -15,6 +30,32 @@ A bright yellow-and-coral, cross-platform food-delivery **demo** built with Expo
 - Checkout with **simulated** payment choices and order confirmation
 - Demo order history, tracking visualization and profile
 - Empty states, reusable UI components, iOS and Android routes
+
+## Screen gallery
+
+Actual device screenshots are pending the first successful build and smoke test. See the [full screenshot checklist](docs/SCREENSHOTS.md).
+
+| Journey | Screens |
+| --- | --- |
+| Getting started | Welcome, login |
+| Discovery | Home, search, food detail |
+| Ordering | Cart, checkout, confirmation and tracking |
+| Account | Orders, profile, favourites, addresses, notifications, help, settings |
+| States | Empty cart, empty search, empty orders |
+
+## Repository structure
+
+```text
+app/                  Expo Router screens
+src/components/       Shared UI
+src/context/          Demo application state
+src/data/             Sample catalogue
+src/theme/            Design tokens
+docs/                 Architecture, testing, screenshots
+.github/              Build workflow and contribution templates
+```
+
+See [architecture](docs/ARCHITECTURE.md), [manual testing](docs/TESTING.md) and [contributing](CONTRIBUTING.md).
 
 ## Run locally
 
