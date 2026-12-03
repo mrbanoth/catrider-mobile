@@ -1,0 +1,1 @@
+{"expo":{"name":"Catrider","slug":"catrider-mobile","scheme":"catrider","version":"1.0.0","orientation":"portrait","userInterfaceStyle":"light","ios":{"supportsTablet":true,"bundleIdentifier":"com.mrbanoth.catrider"},"android":{"package":"com.mrbanoth.catrider","edgeToEdgeEnabled":true},"web":{"bundler":"metro"},"plugins":["expo-router"],"experiments":{"typedRoutes":false}}}
