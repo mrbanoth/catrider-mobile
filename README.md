@@ -4,9 +4,9 @@ A bright yellow-and-coral, cross-platform food-delivery **demo** built with Expo
 
 ## Download Android APK
 
-[![Download APK](https://img.shields.io/badge/Download-Android_APK-FFD600?style=for-the-badge&logo=android&logoColor=black)](https://github.com/mrbanoth/catrider-mobile/releases)
+[![Download APK](https://img.shields.io/badge/Download-Android_APK-FFD600?style=for-the-badge&logo=android&logoColor=black)](https://github.com/mrbanoth/catrider-mobile/releases/latest/download/catrider-android-demo.apk)
 
-**Status: APK not published yet.** This button opens GitHub Releases, where the installable APK will be available once a successful build is uploaded. No APK is currently promised by this link.
+**Status:** The APK is not yet published. The download button will work only after a successful Android build creates a GitHub Release. Check [Android build status](https://github.com/mrbanoth/catrider-mobile/actions/workflows/android-apk.yml) or [Releases](https://github.com/mrbanoth/catrider-mobile/releases). This is a demo APK, not a production app.
 
 ## Features
 - Welcome screen and demo sign in (any valid email + 4-character password; **not** secure authentication)
