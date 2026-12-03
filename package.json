@@ -1,6 +1,34 @@
 {
- "name":"catrider-mobile","version":"1.0.0","private":true,"main":"expo-router/entry",
- "scripts":{"start":"expo start","android":"expo start --android","ios":"expo start --ios","web":"expo start --web","check":"tsc --noEmit"},
- "dependencies":{"expo":"~57.0.17","expo-router":"~57.0.0","expo-status-bar":"~3.0.0","expo-linear-gradient":"~57.0.0","expo-image":"~57.0.0","expo-splash-screen":"~57.0.0","expo-font":"~57.0.0","expo-haptics":"~57.0.0","@expo/vector-icons":"^15.0.0","react":"19.2.0","react-native":"0.86.3","react-native-safe-area-context":"~5.6.0","react-native-screens":"~4.18.0","react-native-web":"^0.21.0","react-dom":"19.2.0"},
- "devDependencies":{"typescript":"~5.9.2","@types/react":"~19.2.0"}
+  "name": "catrider-mobile",
+  "version": "1.0.0",
+  "private": true,
+  "main": "expo-router/entry",
+  "scripts": {
+    "start": "expo start",
+    "android": "expo start --android",
+    "ios": "expo start --ios",
+    "web": "expo start --web",
+    "check": "tsc --noEmit"
+  },
+  "dependencies": {
+    "expo": "~57.0.17",
+    "expo-router": "~57.0.0",
+    "expo-status-bar": "~3.0.0",
+    "expo-linear-gradient": "~57.0.0",
+    "expo-image": "~57.0.0",
+    "expo-splash-screen": "~57.0.0",
+    "expo-font": "~57.0.0",
+    "expo-haptics": "~57.0.0",
+    "@expo/vector-icons": "^15.0.0",
+    "react": "19.2.3",
+    "react-native": "0.86.3",
+    "react-native-safe-area-context": "~5.6.0",
+    "react-native-screens": "~4.18.0",
+    "react-native-web": "^0.21.0",
+    "react-dom": "19.2.3"
+  },
+  "devDependencies": {
+    "typescript": "~5.9.2",
+    "@types/react": "~19.2.0"
+  }
 }
